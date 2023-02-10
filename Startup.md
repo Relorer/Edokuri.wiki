@@ -8,7 +8,7 @@
 2. Install [Visual Studio Code](https://code.visualstudio.com/) _(or another IDE to your liking)_
 1. Install [Flutter](https://docs.flutter.dev/get-started/install)
 1. Run `flutter doctor` to confirm that you are ready to use Flutter
-1. [Switch to the beta channel of Flater](https://docs.flutter.dev/development/tools/sdk/upgrading)
+1. [Switch to the beta channel of Flutter](https://docs.flutter.dev/development/tools/sdk/upgrading)
 > 1. Run `flutter channel beta`
 > 1. Then run `flutter upgrade`
 
