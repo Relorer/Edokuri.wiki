@@ -1,0 +1,1 @@
+In the latest versions, we switched to POCKETBASE for this reason .env file should contain a link to backend server POCKETBASE_URL
